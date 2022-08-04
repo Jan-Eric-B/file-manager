@@ -11,11 +11,11 @@ using FileManager.ViewModels;
 namespace FileManager.Views.Pages;
 
 /// <summary>
-/// Interaction logic for Page1.xaml
+/// Interaction logic for GeneralPage.xaml
 /// </summary>
-public partial class Page1 : INavigableView<Page1ViewModel>
+public partial class GeneralPage : INavigableView<GeneralPageViewModel>
 {
-    public Page1(Page1ViewModel viewModel)
+    public GeneralPage(GeneralPageViewModel viewModel)
     {
         ViewModel = viewModel;
         Loaded += OnLoaded;
@@ -23,7 +23,7 @@ public partial class Page1 : INavigableView<Page1ViewModel>
         InitializeComponent();
     }
 
-    public Page1ViewModel ViewModel
+    public GeneralPageViewModel ViewModel
     {
         get;
     }

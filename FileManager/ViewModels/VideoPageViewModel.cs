@@ -7,7 +7,7 @@ using FileManager.Models.Data;
 
 namespace FileManager.ViewModels;
 
-public class Page3ViewModel : ObservableObject, INavigationAware
+public class VideoPageViewModel : ObservableObject, INavigationAware
 {
     private bool _dataInitialized = false;
 

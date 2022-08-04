@@ -10,11 +10,11 @@ using FileManager.ViewModels;
 namespace FileManager.Views.Pages;
 
 /// <summary>
-/// Interaction logic for Page3.xaml
+/// Interaction logic for VideoPage.xaml
 /// </summary>
-public partial class Page3 : INavigableView<Page3ViewModel>
+public partial class VideoPage : INavigableView<VideoPageViewModel>
 {
-    public Page3(Page3ViewModel viewModel)
+    public VideoPage(VideoPageViewModel viewModel)
     {
         ViewModel = viewModel;
         Loaded += OnLoaded;
@@ -22,7 +22,7 @@ public partial class Page3 : INavigableView<Page3ViewModel>
         InitializeComponent();
     }
 
-    public Page3ViewModel ViewModel
+    public VideoPageViewModel ViewModel
     {
         get;
     }

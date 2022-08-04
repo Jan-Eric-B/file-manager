@@ -7,7 +7,7 @@ using FileManager.Models.Data;
 
 namespace FileManager.ViewModels;
 
-public class Page1ViewModel : ObservableObject, INavigationAware
+public class GeneralPageViewModel : ObservableObject, INavigationAware
 {
     private bool _dataInitialized = false;
 
